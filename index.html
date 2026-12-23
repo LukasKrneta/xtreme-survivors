@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="hr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Xtreme Survivors • The Last Prompt</title
+  ><style>
+    * {
+      margin: 0;
+    }
+    body {
+      background: #071722;
+      overflow: hidden;
+    }
+    canvas {
+      display: block;
+    }
+    #login {
+      position: fixed;
+      z-index: 2;
+      top: 56%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      font: 800 clamp(16px, 2.4vmin, 26px) Nunito;
+      color: #fff4d7;
+    }
+    #login input,
+    #login button {
+      display: block;
+      width: min(78vw, 52vh);
+      box-sizing: border-box;
+      font: inherit;
+      text-align: center;
+      padding: 1.6vmin;
+      margin: 2vmin auto;
+      border: 3px solid #62edbf;
+      border-radius: 12px;
+      background: #102337;
+      color: white;
+    }
+    #login button {
+      background: #62edbf;
+      color: #102337;
+      cursor: pointer;
+    }
+  </style>
+  <script type="module" crossorigin src="./assets/index-06dax4gS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BYXMFonr.css">
+
+  <body>
+    <form id="login">
+      <label for="nick">Kako te upisujemo na Top 5?</label
+      ><input
+        id="nick"
+        placeholder="Korisničko ime"
+        maxlength="16"
+        required
+        autocomplete="off"
+        autofocus
+      /><button>Odaberi lika ▶</button>
+    </form>
+  </body>
+</html>
